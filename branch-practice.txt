@@ -1,0 +1,7 @@
+My first Git branch!
+
+I am learning how to:
+1. Create branches.
+2. Switch branches.
+3. Commit changes.
+4. Merge branches.
