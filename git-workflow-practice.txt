@@ -1,0 +1,10 @@
+MY GIT WORKFLOW PRACTICE
+
+I am learning Git and GitHub.
+
+Today I am practising:
+1. Creating files
+2. Tracking changes
+3. Staging changes
+4. Committing changes
+5. Pushing changes to GitHub
