@@ -1,0 +1,11 @@
+ABOUT MY PROJECT
+
+This is my first GitHub collaboration exercise.
+
+I am learning:
+1. Git version control
+2. Branch management.
+3. Pull Requests.
+4. Team collaboration.
+
+Repository: test
